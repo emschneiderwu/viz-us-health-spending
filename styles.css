@@ -1,0 +1,20 @@
+
+.cr-section .narrative-col .trigger:first-child {
+  padding-top: 20vh;
+}
+
+.cr-section .narrative-col .trigger:last-child {
+  padding-bottom: 20vh;
+}
+
+.cr-section .sticky {
+  pointer-events: none !important;
+  visibility: hidden !important;
+  transition: opacity .75s ease, visibility 0s linear .75s !important;
+}
+
+.cr-section .sticky-col .sticky-col-stack > .cr-active {
+  pointer-events: auto !important;
+  visibility: visible !important;
+  transition: opacity .75s ease, visibility 0s linear 0s !important;
+}
